@@ -19,4 +19,14 @@ function showNum() {
 ```
 
 
+```javascript
+function verify() {
+```
+
+
+```javascript
+function solve() {
+```
+
+
 
