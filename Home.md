@@ -4,6 +4,6 @@ WordFun Outline:
  style.css
 - data/
 dictionary.js
--js/
+- js/
 functionality.js
-index.html
+- index.html
