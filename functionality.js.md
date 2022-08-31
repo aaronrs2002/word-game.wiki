@@ -17,7 +17,7 @@ Last thing this function does is write the HTML line items which includes the "c
 ```javascript
 function showNum() {
 ```
-
+This is the function that toggles the chosen word if the user gives up. First, it declares the user is "cheating." therefore, they will receive no winnings upon selecting the "Solve" button. Next, the button/chosen word toggle takes place while the input field named "solveWord" is populated with the chosen word.
 
 ```javascript
 function verify() {
