@@ -22,11 +22,13 @@ This is the function that toggles the chosen word if the user gives up. First, i
 ```javascript
 function verify() {
 ```
-
+This function is built to determines if the letter in the "userGuess" field resides within the chosen word. Each letter of the chose word is compared to user guess by way of "for loop." While doing this it is important to force each compared letter to be in "lower case" to avoid any confusion. If the "letterSolved[i]" equals the user letter guess the holding " ~ " is replaced with the correct chosen letter. If the user queried a letter that does not reside in the "letterSolved", it is now placed within the "failedRequests" array and the appended to the 
+"requestFailedHTML" string. For each item in the "failedRequests" array points will be deducted upon solving the problem. The "requestFailedHTML" will display which letter have failed for the user.
 
 ```javascript
 function solve() {
 ```
+First thing "solve()" does is count the number of items within the "failedRequests" array with a "for loop." For eac item in this array, points are taken off the complete score. Next, the status alert box is displayed. If the global "cheated"variable is true all winning are negated. Otherwise added, minus deductions. If the solvedWord field does not match our chosen word, or "wordPrep.toLowerCase()," we set the alert box to "alert-danger," which is bootstrap's red color while we send the message of the user loss. Last there is a three second delay before the game resets.
 
 
 
