@@ -5,5 +5,5 @@ WordFun Outline:
 - data/
 dictionary.js
 - js/
-functionality.js
+[functionality.js] (https://github.com/aaronrs2002/word-game/wiki/functionality.js)
 - index.html
